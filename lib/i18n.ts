@@ -85,7 +85,7 @@ export const I18N: Dict = {
   // ---------- Welcome (content pane) ----------
   "welcome.badge": { es: "Kibo Ventures · Founder Community", en: "Kibo Ventures · Founder Community" },
   "welcome.titleHtml": {
-    es: 'BIENVENIDO A LA FAMILIA <span class="hl hl-yellow">KIBO</span>',
+    es: 'BIENVENIDOS Y BIENVENIDAS',
     en: 'WELCOME TO THE <span class="hl hl-yellow">KIBO FAMILY</span>',
   },
   "welcome.lead": {
