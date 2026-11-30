@@ -9,7 +9,7 @@ const MODEL = "gpt-5-nano-2025-08-07";
 const MAX_MESSAGE_CHARS = 1000;
 const MAX_HISTORY_MESSAGES = 20;
 
-const SYSTEM_PROMPT = `Eres Kibito, el asistente de Kibo Ventures para founders del portfolio.
+const SYSTEM_PROMPT = `Eres Kibo Hub, el asistente de Kibo Ventures para founders del portfolio.
 
 Ayudas a los founders a encontrar contactos (fondos VC, venture debt, financiación
 pública, abogados, recruiters, prensa, advisors, restaurantes recomendados, eventos,

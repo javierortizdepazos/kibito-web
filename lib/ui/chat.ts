@@ -81,7 +81,7 @@ export function initChat(els: ChatElements, opts: { onSend?: () => void } = {}) 
   function addMsg(role: "user" | "bot", text: string) {
     const el = document.createElement("div");
     el.className = "msg " + (role === "user" ? "user" : "bot");
-    el.innerHTML = (role === "user" ? "" : '<div class="msg-label">Kibito</div>') + (role === "user" ? esc(text) : mdLite(text));
+    el.innerHTML = (role === "user" ? "" : '<div class="msg-label">Kibo Hub</div>') + (role === "user" ? esc(text) : mdLite(text));
     els.scroll.appendChild(el);
     scrollToEnd();
     return el;
@@ -172,7 +172,7 @@ export function initChat(els: ChatElements, opts: { onSend?: () => void } = {}) 
       });
       if (res.status === 401) throw new Error("session");
       const data = await res.json();
-      thinkingEl.innerHTML = '<div class="msg-label">Kibito</div>' + mdLite(data.reply || t("chat.noReply"));
+      thinkingEl.innerHTML = '<div class="msg-label">Kibo Hub</div>' + mdLite(data.reply || t("chat.noReply"));
       if (data.history) history = data.history;
       if (data.cardGroups && data.cardGroups.length) {
         const holder = document.createElement("div");
@@ -181,7 +181,7 @@ export function initChat(els: ChatElements, opts: { onSend?: () => void } = {}) 
       }
       if (data.escalated) renderEscalationBox(thinkingEl, data.question || text);
     } catch (err: any) {
-      thinkingEl.innerHTML = '<div class="msg-label">Kibito</div>' + esc(err?.message === "session" ? t("chat.sessionExpired") : t("chat.connError"));
+      thinkingEl.innerHTML = '<div class="msg-label">Kibo Hub</div>' + esc(err?.message === "session" ? t("chat.sessionExpired") : t("chat.connError"));
     }
     thinkingEl.classList.remove("thinking");
     thinkingEl.removeAttribute("aria-busy");

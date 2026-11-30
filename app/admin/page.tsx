@@ -342,7 +342,7 @@ function ContentPanel() {
       </div>
       <p className="adm-muted adm-small">
         {grid ? `${grid.length} filas` : "Cargando…"}
-        {collection?.syncsChatbot ? " · Al guardar también se actualiza lo que consulta Kibito AI." : ""} Las listas (tags, fotos, tipos) van separadas por comas.
+        {collection?.syncsChatbot ? " · Al guardar también se actualiza lo que consulta Kibo Hub AI." : ""} Las listas (tags, fotos, tipos) van separadas por comas.
       </p>
       {msg && <p className={msg.kind === "ok" ? "adm-ok" : msg.kind === "warn" ? "adm-warn" : "adm-error"} role="status">{msg.text}</p>}
       {grid && (

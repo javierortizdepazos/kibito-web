@@ -10,7 +10,7 @@ type Dict = Record<string, { es: string; en: string }>;
 export const I18N: Dict = {
   // ---------- Sidebar nav ----------
   "nav.welcome": { es: "Welcome", en: "Welcome" },
-  "nav.chat": { es: "Kibito AI", en: "Kibito AI" },
+  "nav.chat": { es: "Kibo Hub AI", en: "Kibo Hub AI" },
   "nav.meetkibo": { es: "Meet Kibo", en: "Meet Kibo" },
   "nav.meetkibo_principles": { es: "Our Principles", en: "Our Principles" },
   "nav.meetkibo_team": { es: "Team", en: "Team" },
@@ -109,24 +109,24 @@ export const I18N: Dict = {
   "welcome.card5.title": { es: "The Kibo List (Restaurantes)", en: "The Kibo List (Restaurants)" },
   "welcome.card5.desc": { es: "Recomendaciones seleccionadas por el equipo para comidas de trabajo y cenas de founders por ciudad.", en: "Team-curated recommendations for business meals and founder dinners, by city." },
   "welcome.card5.link": { es: "Ver restaurantes", en: "View restaurants" },
-  "welcome.card6.title": { es: "Asistente IA Kibito", en: "Kibito AI Assistant" },
+  "welcome.card6.title": { es: "Asistente IA Kibo Hub", en: "Kibo Hub AI Assistant" },
   "welcome.card6.desc": { es: "Pregunta cualquier duda sobre el portafolio, pide recomendaciones o solicita introducciones al equipo.", en: "Ask anything about the portfolio, get recommendations, or request introductions from the team." },
-  "welcome.card6.link": { es: "Abrir Kibito", en: "Open Kibito" },
+  "welcome.card6.link": { es: "Abrir Kibo Hub", en: "Open Kibo Hub" },
   "welcome.feedbackTitle": { es: "Estamos continuamente trabajando en nuevas secciones", en: "We're continuously working on new sections" },
   "welcome.feedbackText": {
-    es: "Tu feedback nos ayuda a mejorar. ¿Echas en falta algún contacto o recurso? Puedes comentárselo a Kibito o a tu contacto en Kibo.",
-    en: "Your feedback helps us improve. Missing a contact or resource? Let Kibito know, or reach out to your contact at Kibo.",
+    es: "Tu feedback nos ayuda a mejorar. ¿Echas en falta algún contacto o recurso? Puedes comentárselo a Kibo Hub o a tu contacto en Kibo.",
+    en: "Your feedback helps us improve. Missing a contact or resource? Let Kibo Hub know, or reach out to your contact at Kibo.",
   },
-  "welcome.askKibito": { es: "Preguntar a Kibito", en: "Ask Kibito" },
+  "welcome.askKibito": { es: "Preguntar a Kibo Hub", en: "Ask Kibo Hub" },
 
-  // ---------- Chat welcome (Kibito AI tab) ----------
+  // ---------- Chat welcome (Kibo Hub AI tab) ----------
   "chat.titleHtml": {
     es: 'Bienvenido a tu <span class="hl hl-red">Camino</span> con Kibo',
     en: 'Welcome to your <span class="hl hl-red">Path</span> with Kibo',
   },
   "chat.subtitle": {
-    es: "Contactos, restaurantes, guías y documentos de Kibo. Si quieres contactar a alguien, Kibito prepara la solicitud para que el equipo la apruebe.",
-    en: "Kibo's contacts, restaurants, guides and documents. If you want to reach out to someone, Kibito prepares the request for the team to approve.",
+    es: "Contactos, restaurantes, guías y documentos de Kibo. Si quieres contactar a alguien, Kibo Hub prepara la solicitud para que el equipo la apruebe.",
+    en: "Kibo's contacts, restaurants, guides and documents. If you want to reach out to someone, Kibo Hub prepares the request for the team to approve.",
   },
   "chat.suggestion1": { es: "¿Qué fondos VC hay en USA?", en: "What VC funds are there in the US?" },
   "chat.suggestion2": { es: "Sitios para cenar en Madrid, algo formal", en: "Places to have dinner in Madrid, somewhere formal" },
@@ -136,7 +136,7 @@ export const I18N: Dict = {
   "chat.suggestion2Short": { es: "Cenar en Madrid, formal", en: "Dinner in Madrid, formal" },
   "chat.suggestion3Short": { es: "La plantilla de board deck", en: "The board deck template" },
   "chat.suggestion4Short": { es: "Pedir una intro con un fondo", en: "Request an intro to a fund" },
-  "chat.placeholder": { es: "Escribe tu pregunta a Kibito…", en: "Type your question for Kibito…" },
+  "chat.placeholder": { es: "Escribe tu pregunta a Kibo Hub…", en: "Type your question for Kibo Hub…" },
   "chat.thinking": { es: "Pensando…", en: "Thinking…" },
   "chat.noReply": { es: "No he podido responder ahora mismo.", en: "I couldn't reply right now." },
   "chat.noBackend": { es: "No he podido conectar con el backend todavía.", en: "Couldn't connect to the backend yet." },
@@ -144,7 +144,7 @@ export const I18N: Dict = {
   "chat.escalation.send": { es: "Enviar al equipo", en: "Send to the team" },
   "chat.escalation.missing": { es: "Escribe tu pregunta y tu nombre", en: "Add your question and your name" },
   "chat.escalation.sent": { es: "Enviado — el equipo de Kibo te contactará pronto.", en: "Sent — the Kibo team will reach out soon." },
-  "chat.escalation.contactLabel": { es: "Pregunta sin responder por Kibito", en: "Question Kibito couldn't answer" },
+  "chat.escalation.contactLabel": { es: "Pregunta sin responder por Kibo Hub", en: "Question Kibo Hub couldn't answer" },
 
   // ---------- Our Principles ----------
   "principles.subtitle": { es: "El manifiesto y los valores que guían a Kibo Ventures.", en: "The manifesto and values that guide Kibo Ventures." },
@@ -420,12 +420,12 @@ export const I18N: Dict = {
   "recs.by": { es: "de", en: "by" },
 
   // ---------- Chat ----------
-  "chat.connError": { es: "No he podido conectar con Kibito. Inténtalo de nuevo en un momento.", en: "I couldn't reach Kibito. Please try again in a moment." },
+  "chat.connError": { es: "No he podido conectar con Kibo Hub. Inténtalo de nuevo en un momento.", en: "I couldn't reach Kibo Hub. Please try again in a moment." },
   "chat.sessionExpired": { es: "Tu sesión ha caducado. Recarga la página para volver a entrar.", en: "Your session has expired. Reload the page to sign in again." },
   "chat.contextLabel": { es: "Preguntando sobre", en: "Asking about" },
   "chat.contextClear": { es: "Quitar contexto", en: "Remove context" },
-  "chat.inputLabel": { es: "Mensaje para Kibito", en: "Message for Kibito" },
-  "chat.logLabel": { es: "Conversación con Kibito", en: "Conversation with Kibito" },
+  "chat.inputLabel": { es: "Mensaje para Kibo Hub", en: "Message for Kibo Hub" },
+  "chat.logLabel": { es: "Conversación con Kibo Hub", en: "Conversation with Kibo Hub" },
 
   // ---------- Tarjetas de resultados del chat ----------
   "cards.open": { es: "Ver / Descargar", en: "View / Download" },
@@ -488,8 +488,8 @@ export const I18N: Dict = {
   "ai.showNotes": { es: "Ver notas", en: "Show notes" },
   "ai.hideNotes": { es: "Ocultar notas", en: "Hide notes" },
 
-  // ---------- Pregúntale a Kibito ----------
-  "ask.button": { es: "Pregúntale a Kibito", en: "Ask Kibito" },
+  // ---------- Pregúntale a Kibo Hub ----------
+  "ask.button": { es: "Pregúntale a Kibo Hub", en: "Ask Kibo Hub" },
   "ask.placeholder": { es: "¿Qué quieres saber sobre «{title}»?", en: "What would you like to know about “{title}”?" },
 
   // ---------- Buscador global ----------
@@ -498,7 +498,7 @@ export const I18N: Dict = {
   "search.placeholder": { es: "Busca contactos, documentos, restaurantes, secciones…", en: "Search contacts, documents, restaurants, sections…" },
   "search.empty": { es: "Sin resultados para «{q}».", en: "No results for “{q}”." },
   "search.hint": { es: "↑↓ para moverte · Enter para abrir · Esc para cerrar", en: "↑↓ to move · Enter to open · Esc to close" },
-  "search.askKibito": { es: "Preguntar a Kibito: «{q}»", en: "Ask Kibito: “{q}”" },
+  "search.askKibito": { es: "Preguntar a Kibo Hub: «{q}»", en: "Ask Kibo Hub: “{q}”" },
   "search.group.sections": { es: "Secciones", en: "Sections" },
   "search.group.people": { es: "Personas", en: "People" },
   "search.group.network": { es: "Red profesional", en: "Professional network" },
@@ -506,7 +506,7 @@ export const I18N: Dict = {
   "search.group.documents": { es: "Documentos", en: "Documents" },
   "search.group.events": { es: "Eventos", en: "Events" },
   "search.group.resources": { es: "Recursos", en: "Resources" },
-  "search.group.ask": { es: "Kibito AI", en: "Kibito AI" },
+  "search.group.ask": { es: "Kibo Hub AI", en: "Kibo Hub AI" },
 
   // ---------- Calendario ----------
   "cal.future.subtitle": { es: "Próximos eventos de la comunidad Kibo, en directo desde Google Calendar.", en: "Upcoming Kibo community events, live from Google Calendar." },
@@ -546,7 +546,7 @@ export const I18N: Dict = {
   "check.network": { es: "Explora la red profesional", en: "Explore the professional network" },
   "check.perks": { es: "Activa tus perks", en: "Claim your perks" },
   "check.calendar": { es: "Suscríbete al calendario de eventos", en: "Subscribe to the events calendar" },
-  "check.chat": { es: "Hazle una pregunta a Kibito", en: "Ask Kibito a question" },
+  "check.chat": { es: "Hazle una pregunta a Kibo Hub", en: "Ask Kibo Hub a question" },
 
   // ---------- Accesibilidad ----------
   "a11y.toggleSection": { es: "Mostrar u ocultar subsecciones de {name}", en: "Show or hide {name} subsections" },

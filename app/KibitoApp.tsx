@@ -1857,7 +1857,7 @@ export default function KibitoApp() {
                   </svg>
                 </div>
                 <h1 id="chat-h1">Welcome to your <span className="hl hl-red">Path</span> with Kibo</h1>
-                <p id="chat-subtitle">Contactos, restaurantes, guías y documentos de Kibo. Si quieres contactar a alguien, Kibito prepara la solicitud para que el equipo la apruebe.</p>
+                <p id="chat-subtitle">Contactos, restaurantes, guías y documentos de Kibo. Si quieres contactar a alguien, Kibo Hub prepara la solicitud para que el equipo la apruebe.</p>
                 <div className="values-row" style={{ justifyContent: "center", margin: "16px 0 6px" }}>
                   <span className="value-badge" style={{ background: "#EF3A471a", color: "#EF3A47" }}>Passion</span>
                   <span className="value-badge" style={{ background: "#4594F41a", color: "#4594F4" }}>Ambition</span>
@@ -1874,7 +1874,7 @@ export default function KibitoApp() {
             </div>
             <div className="chat-context" id="chat-context" ref={chatContextRef} hidden></div>
             <form id="chat-form" ref={chatFormRef}>
-              <input id="chat-input" type="text" placeholder="Escribe tu pregunta a Kibito…" aria-label="Mensaje para Kibito" autoComplete="off" maxLength={1000} ref={chatInputRef} />
+              <input id="chat-input" type="text" placeholder="Escribe tu pregunta a Kibo Hub…" aria-label="Mensaje para Kibo Hub" autoComplete="off" maxLength={1000} ref={chatInputRef} />
               <button id="chat-send" type="submit" ref={chatSendRef}>Enviar</button>
             </form>
           </div>
