@@ -52,11 +52,11 @@ export default function AccesoPage() {
                 width: 38,
                 height: 38,
                 borderRadius: 10,
-                background: "var(--accent, #EF3A47)",
+                background: "var(--accent, #2754C7)",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                boxShadow: "0 4px 12px rgba(239, 58, 71, 0.3)",
+                boxShadow: "0 4px 12px rgba(39, 84, 199, 0.3)",
               }}
             >
               <KiboArrow size={20} color="#FFFFFF" />
@@ -110,12 +110,12 @@ export default function AccesoPage() {
               padding: "11px 14px",
               borderRadius: 9,
               border: "none",
-              background: "var(--accent, #EF3A47)",
+              background: "var(--accent, #2754C7)",
               color: "#FFFFFF",
               fontWeight: 700,
               fontSize: 14,
               cursor: status === "checking" ? "default" : "pointer",
-              boxShadow: "0 4px 14px rgba(239, 58, 71, 0.25)",
+              boxShadow: "0 4px 14px rgba(39, 84, 199, 0.25)",
               fontFamily: "inherit",
             }}
           >

@@ -493,7 +493,7 @@ export default function KibitoApp() {
           </div>
 
           <div class="welcome-card" data-pane="chat">
-            <div class="wc-icon" style="background:rgba(239,58,71,0.1);color:#EF3A47;">${iconSvg("sparkles", 22, "#EF3A47")}</div>
+            <div class="wc-icon" style="background:var(--accent-bg);color:var(--accent);">${iconSvg("sparkles", 22, "var(--accent)")}</div>
             <div class="wc-title">${t("welcome.card6.title")}</div>
             <div class="wc-desc">${t("welcome.card6.desc")}</div>
             <div class="wc-link">${t("welcome.card6.link")} <span>→</span></div>
@@ -1879,9 +1879,9 @@ export default function KibitoApp() {
                 <div
                   className="page-icon-badge"
                   style={{
-                    background: "var(--accent, #EF3A47)",
+                    background: "var(--accent, #2754C7)",
                     color: "#FFFFFF",
-                    boxShadow: "0 4px 14px rgba(239, 58, 71, 0.35)",
+                    boxShadow: "0 4px 14px rgba(39, 84, 199, 0.35)",
                   }}
                 >
                   <svg width="26" height="26" viewBox="0 0 218 218" fill="none" xmlns="http://www.w3.org/2000/svg">

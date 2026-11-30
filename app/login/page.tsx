@@ -68,11 +68,11 @@ export default function LoginPage() {
                 width: 38,
                 height: 38,
                 borderRadius: 10,
-                background: "var(--accent, #EF3A47)",
+                background: "var(--accent, #2754C7)",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                boxShadow: "0 4px 12px rgba(239, 58, 71, 0.3)",
+                boxShadow: "0 4px 12px rgba(39, 84, 199, 0.3)",
               }}
             >
               <KiboArrow size={20} color="#FFFFFF" />
@@ -130,7 +130,7 @@ export default function LoginPage() {
               fontFamily: "inherit",
             }}
             onFocus={(e) => {
-              e.target.style.borderColor = "var(--accent, #EF3A47)";
+              e.target.style.borderColor = "var(--accent, #2754C7)";
             }}
             onBlur={(e) => {
               e.target.style.borderColor = "rgba(0, 0, 48, 0.16)";
@@ -143,20 +143,20 @@ export default function LoginPage() {
               padding: "11px 14px",
               borderRadius: 9,
               border: "none",
-              background: "var(--accent, #EF3A47)",
+              background: "var(--accent, #2754C7)",
               color: "#FFFFFF",
               fontWeight: 700,
               fontSize: 14,
               cursor: status === "sending" ? "default" : "pointer",
-              boxShadow: "0 4px 14px rgba(239, 58, 71, 0.25)",
+              boxShadow: "0 4px 14px rgba(39, 84, 199, 0.25)",
               transition: "background 0.15s ease",
               fontFamily: "inherit",
             }}
             onMouseOver={(e) => {
-              if (status !== "sending") e.currentTarget.style.background = "#D92E3B";
+              if (status !== "sending") e.currentTarget.style.background = "#1D41A0";
             }}
             onMouseOut={(e) => {
-              if (status !== "sending") e.currentTarget.style.background = "var(--accent, #EF3A47)";
+              if (status !== "sending") e.currentTarget.style.background = "var(--accent, #2754C7)";
             }}
           >
             {status === "sending" ? t("login.submitting") : t("login.submit")}

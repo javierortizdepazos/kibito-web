@@ -40,13 +40,13 @@
   --text-lighter: rgba(0, 0, 48, 0.42);
   --border: rgba(0, 0, 48, 0.1);
   --hover: rgba(0, 0, 48, 0.04);
-  --accent: #EF3A47;
-  --accent-hover: #D92E3B;
+  --accent: #2754C7;
+  --accent-hover: #1D41A0;
   --accent-2: #4594F4;
   --accent-nzyme: #004B70;
   --accent-yellow: #F9C521;
   --accent-green: #1FC974;
-  --accent-bg: rgba(239, 58, 71, 0.09);
+  --accent-bg: rgba(39, 84, 199, 0.09);
   --shadow-sm: 0 1px 3px rgba(0, 0, 48, 0.06);
   --shadow-md: 0 4px 18px rgba(0, 0, 48, 0.08), 0 1px 3px rgba(0, 0, 48, 0.04);
   --shadow-lg: 0 14px 34px rgba(0, 0, 48, 0.12), 0 2px 6px rgba(0, 0, 48, 0.04);
@@ -65,9 +65,10 @@
     --text-lighter: rgba(242, 242, 249, 0.45);
     --border: rgba(242, 242, 249, 0.12);
     --hover: rgba(242, 242, 249, 0.06);
-    --accent: #EF3A47;
+    --accent: #4594F4;
+    --accent-hover: #6AAAF7;
     --accent-2: #4594F4;
-    --accent-bg: rgba(239, 58, 71, 0.16);
+    --accent-bg: rgba(69, 148, 244, 0.16);
     --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.5);
     --shadow-md: 0 4px 18px rgba(0, 0, 0, 0.5);
     --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.6);
@@ -83,9 +84,10 @@
   --text-lighter: rgba(242, 242, 249, 0.45);
   --border: rgba(242, 242, 249, 0.12);
   --hover: rgba(242, 242, 249, 0.06);
-  --accent: #EF3A47;
+  --accent: #4594F4;
+  --accent-hover: #6AAAF7;
   --accent-2: #4594F4;
-  --accent-bg: rgba(239, 58, 71, 0.16);
+  --accent-bg: rgba(69, 148, 244, 0.16);
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.5);
   --shadow-md: 0 4px 18px rgba(0, 0, 0, 0.5);
   --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.6);
@@ -127,7 +129,7 @@ a:hover { text-decoration: underline; }
 /* Sidebar */
 #sidebar { width:256px; flex-shrink:0; background:var(--sidebar-bg); padding:18px 12px; display:flex; flex-direction:column; gap:2px; overflow-y:auto; }
 .brand { font-family:"Pacaembu","Space Grotesk",sans-serif; font-size:15px; font-weight:600; color:#fff; padding:6px 8px 18px; display:flex; align-items:center; gap:10px; border-bottom:1px solid rgba(242,242,249,0.08); margin-bottom:12px; }
-.brand .mark { width:28px; height:28px; border-radius:8px; background:var(--accent); display:flex; align-items:center; justify-content:center; color:#fff; flex-shrink:0; box-shadow:0 2px 8px rgba(239,58,71,0.35); }
+.brand .mark { width:28px; height:28px; border-radius:8px; background:var(--accent); display:flex; align-items:center; justify-content:center; color:#fff; flex-shrink:0; box-shadow:0 2px 8px rgba(39,84,199,0.35); }
 .brand-logo-svg { max-height:22px; width:auto; color:#fff; }
 .navrow { display:flex; align-items:stretch; }
 .navitem { flex:1; display:flex; align-items:center; gap:9px; padding:8px 10px; border-radius:8px; color:var(--sidebar-text); font-size:12.5px; font-weight:600; text-transform:uppercase; letter-spacing:0.03em; cursor:pointer; border:none; background:transparent; text-align:left; font-family:inherit; }
@@ -162,7 +164,7 @@ a:hover { text-decoration: underline; }
 .hl { padding:1px 8px; border-radius:6px; font-weight:700; white-space:nowrap; }
 .hl-yellow { background:rgba(249,197,33,.4); color:#6B4E00; }
 .hl-blue { background:rgba(69,148,244,.2); color:#1D5FB8; }
-.hl-red { background:rgba(239,58,71,.16); color:var(--accent-hover); }
+.hl-red { background:rgba(239,58,71,.16); color:#D92E3B; }
 .hl-green { background:rgba(31,201,116,.2); color:#0F9B53; }
 
 /* Stat strip — bloques de estadística grandes con divisores, estilo "80+ / 1st IPO / €120M" */
@@ -390,7 +392,7 @@ a.ai-item-title:hover { color:var(--accent); }
   justify-content: center;
   flex-shrink: 0;
   box-shadow: var(--shadow-sm);
-  border: 1px solid rgba(239, 58, 71, 0.15);
+  border: 1px solid rgba(39, 84, 199, 0.15);
 }
 
 /* Welcome Page */
@@ -502,7 +504,7 @@ a.ai-item-title:hover { color:var(--accent); }
   gap: 6px;
 }
 .feedback-box {
-  background: linear-gradient(135deg, rgba(69, 148, 244, 0.08), rgba(239, 58, 71, 0.04));
+  background: linear-gradient(135deg, rgba(69, 148, 244, 0.08), rgba(39, 84, 199, 0.05));
   border: 1px solid rgba(69, 148, 244, 0.2);
   border-radius: 16px;
   padding: 22px 26px;
