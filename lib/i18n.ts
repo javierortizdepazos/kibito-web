@@ -552,6 +552,8 @@ export const I18N: Dict = {
   "a11y.toggleSection": { es: "Mostrar u ocultar subsecciones de {name}", en: "Show or hide {name} subsections" },
   "a11y.mainNav": { es: "Navegación principal", en: "Main navigation" },
   "a11y.language": { es: "Idioma", en: "Language" },
+  "a11y.themeDark": { es: "Cambiar a modo oscuro", en: "Switch to dark mode" },
+  "a11y.themeLight": { es: "Cambiar a modo claro", en: "Switch to light mode" },
 
   // ---------- Login ----------
   "login.title": { es: "Portal de Founders", en: "Founders Portal" },

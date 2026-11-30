@@ -1643,6 +1643,34 @@ export default function KibitoApp() {
     RENDERERS["other-ai"] = renderAIRepositoryPane;
     RENDERERS["other-recs"] = renderTopRecommendationsPane;
 
+    // ---------- Tema claro / oscuro ----------
+    // Sin preferencia guardada se sigue el modo del sistema; al pulsar el botón se fija a mano.
+    const SUN_SVG = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>`;
+    const MOON_SVG = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>`;
+    function currentTheme(): "light" | "dark" {
+      const attr = document.documentElement.getAttribute("data-theme");
+      if (attr === "dark" || attr === "light") return attr;
+      return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    }
+    function syncThemeButton() {
+      const b = document.getElementById("theme-btn");
+      if (!b) return;
+      const dark = currentTheme() === "dark";
+      b.innerHTML = dark ? SUN_SVG : MOON_SVG;
+      const label = t(dark ? "a11y.themeLight" : "a11y.themeDark");
+      b.setAttribute("aria-label", label);
+      b.setAttribute("title", label);
+    }
+    function applyTheme(theme: "light" | "dark") {
+      document.documentElement.setAttribute("data-theme", theme);
+      try {
+        localStorage.setItem("kibo_theme", theme);
+      } catch (e) {
+        // ignore
+      }
+      syncThemeButton();
+    }
+
     // ---------- Selector de idioma ----------
     function ensureLangSwitcher() {
       let el = document.getElementById("lang-switcher");
@@ -1661,6 +1689,13 @@ export default function KibitoApp() {
       el.querySelectorAll(".lang-btn").forEach((btn) =>
         btn.addEventListener("click", () => applyLang((btn as HTMLElement).dataset.lang as Lang))
       );
+      const themeBtn = document.createElement("button");
+      themeBtn.id = "theme-btn";
+      themeBtn.className = "theme-btn";
+      themeBtn.type = "button";
+      themeBtn.addEventListener("click", () => applyTheme(currentTheme() === "dark" ? "light" : "dark"));
+      el.appendChild(themeBtn);
+      syncThemeButton();
       return el;
     }
     function applyChatStaticText() {

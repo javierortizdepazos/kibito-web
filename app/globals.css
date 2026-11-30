@@ -120,6 +120,9 @@ a:hover { text-decoration: underline; }
 .lang-btn { border:none; background:none; padding:5px 13px; border-radius:999px; font-size:12px; font-weight:700; color:var(--text-lighter); cursor:pointer; font-family:inherit; letter-spacing:.02em; }
 .lang-btn:hover:not(.active) { color:var(--text); }
 .lang-btn.active { background:var(--accent); color:#fff; }
+.theme-btn { border:none; background:none; display:flex; align-items:center; justify-content:center; width:30px; padding:0; margin-left:2px; border-left:1px solid var(--border); border-radius:0 999px 999px 0; color:var(--text-light); cursor:pointer; }
+.theme-btn:hover { color:var(--text); }
+.theme-btn:focus-visible { outline:2px solid var(--accent); outline-offset:1px; }
 
 /* Sidebar */
 #sidebar { width:256px; flex-shrink:0; background:var(--sidebar-bg); padding:18px 12px; display:flex; flex-direction:column; gap:2px; overflow-y:auto; }
