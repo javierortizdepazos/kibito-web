@@ -205,6 +205,13 @@ table.ntable tbody tr:hover td { background:var(--hover); }
 .avatar { width:27px; height:27px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:700; color:#fff; flex-shrink:0; object-fit:cover; }
 .company-logo { width:120px; height:52px; border-radius:8px; object-fit:contain; background:#fff; border:1px solid var(--border); flex-shrink:0; padding:4px; }
 .badge { display:inline-flex; align-items:center; padding:2.5px 10px; border-radius:99px; font-size:11.3px; font-weight:600; white-space:nowrap; }
+/* Modo oscuro: los azules marino de la paleta de badges se vuelven ilegibles, se aclaran. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .badge-ink { color:#A9B4FF !important; background:rgba(169,180,255,0.16) !important; }
+  :root:not([data-theme="light"]) .badge-deep { color:#5CC3F0 !important; background:rgba(92,195,240,0.16) !important; }
+}
+:root[data-theme="dark"] .badge-ink { color:#A9B4FF !important; background:rgba(169,180,255,0.16) !important; }
+:root[data-theme="dark"] .badge-deep { color:#5CC3F0 !important; background:rgba(92,195,240,0.16) !important; }
 
 /* Document cards with thumbnail preview */
 .doc-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(168px,1fr)); gap:14px; margin:12px 0 4px; }

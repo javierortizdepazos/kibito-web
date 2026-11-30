@@ -134,7 +134,10 @@ export default function KibitoApp() {
     function badge(text?: string | null, colorKey?: string) {
       if (!text) return "";
       const c = hashColor(colorKey || text);
-      return `<span class="badge" style="background:${c}1f;color:${c}">${esc(text)}</span>`;
+      // Los dos azules marino de la paleta no se leen en modo oscuro: llevan una clase
+      // que globals.css reemplaza por un tono claro solo en dark.
+      const dark = c === "#000030" ? " badge-ink" : c === "#004B70" ? " badge-deep" : "";
+      return `<span class="badge${dark}" style="background:${c}1f;color:${c}">${esc(text)}</span>`;
     }
     function uniqueSorted(arr: any[]) {
       return Array.from(new Set(arr.filter(Boolean))).sort();
