@@ -128,8 +128,8 @@ a:hover { text-decoration: underline; }
 
 /* Sidebar */
 #sidebar { width:256px; flex-shrink:0; background:var(--sidebar-bg); padding:18px 12px; display:flex; flex-direction:column; gap:2px; overflow-y:auto; }
-.brand { font-family:"Pacaembu","Space Grotesk",sans-serif; font-size:15px; font-weight:600; color:#fff; padding:6px 8px 18px; display:flex; align-items:center; gap:10px; border-bottom:1px solid rgba(242,242,249,0.08); margin-bottom:12px; }
-.brand-wordmark { display:block; width:96px; }
+.brand { font-family:"Pacaembu","Space Grotesk",sans-serif; font-size:15px; font-weight:600; color:#fff; padding:6px 8px 18px; display:flex; align-items:center; justify-content:center; gap:10px; border-bottom:1px solid rgba(242,242,249,0.08); margin-bottom:12px; }
+.brand-wordmark { display:block; width:68px; }
 .brand-wordmark img { display:block; width:100%; height:auto; }
 /* La flecha solo se usa cuando el sidebar se contrae y el logo no cabe. */
 .brand .mark { width:28px; height:28px; border-radius:8px; background:var(--accent); display:none; align-items:center; justify-content:center; color:#fff; flex-shrink:0; box-shadow:0 2px 8px rgba(39,84,199,0.35); }
