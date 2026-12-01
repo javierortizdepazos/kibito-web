@@ -166,6 +166,11 @@ a:hover { text-decoration: underline; }
 /* Brand highlight marks — reproduce el "resaltado tipo marcador" de kiboventures.com */
 .hl { padding:1px 8px; border-radius:6px; font-weight:700; white-space:nowrap; }
 .hl-yellow { background:rgba(249,197,33,.4); color:#6B4E00; }
+/* Modo oscuro: el amarillo translúcido se pierde sobre el fondo, se usa pleno con texto azul marino. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .hl-yellow { background:#F9C521; color:#000030; }
+}
+:root[data-theme="dark"] .hl-yellow { background:#F9C521; color:#000030; }
 .hl-blue { background:rgba(69,148,244,.2); color:#1D5FB8; }
 .hl-red { background:rgba(239,58,71,.16); color:#D92E3B; }
 .hl-green { background:rgba(31,201,116,.2); color:#0F9B53; }
