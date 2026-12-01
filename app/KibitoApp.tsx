@@ -271,9 +271,11 @@ export default function KibitoApp() {
       const isMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
       sidebarEl.setAttribute("aria-label", t("a11y.mainNav"));
       sidebarEl.innerHTML =
-        '<div class="brand"><span class="mark">' +
+        '<div class="brand"><span class="brand-wordmark label" role="img" aria-label="Kibo Ventures">' +
+        '<img src="/kibo-ventures-logo.svg" alt="Kibo Ventures">' +
+        '</span><span class="mark">' +
         KIBO_ARROW_SVG +
-        '</span><span class="label" style="font-weight:700;letter-spacing:0.04em;">KIBO VENTURES</span></div>' +
+        '</span></div>' +
         `<button class="sidebar-search" id="open-search" aria-label="${esc(t("search.label"))}" aria-keyshortcuts="${isMac ? "Meta+K" : "Control+K"}"><span class="ic">${iconSvg("search", 15)}</span><span class="label">${esc(t("search.button"))}</span><kbd class="label">${isMac ? "⌘K" : "Ctrl K"}</kbd></button>` +
         NAV.map((item) => {
           if (item.divider) return '<div class="sidebar-divider"></div>';
