@@ -7,10 +7,10 @@ import { t, setCurrentLang, type Lang } from "@/lib/i18n";
 export default function LoginPage() {
   const [password, setPassword] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "error">("idle");
-  const [, setLang] = useState<Lang>("es");
+  const [, setLang] = useState<Lang>("en");
 
   useEffect(() => {
-    let lang: Lang = navigator.language?.toLowerCase().startsWith("es") ? "es" : "en";
+    let lang: Lang = "en";
     try {
       const saved = localStorage.getItem("kibo_lang");
       if (saved === "es" || saved === "en") lang = saved;

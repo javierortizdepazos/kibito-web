@@ -1714,7 +1714,7 @@ export default function KibitoApp() {
       applyChatStaticText();
       selectPane(currentPaneId, false);
     }
-    let initialLang: Lang = "es";
+    let initialLang: Lang = "en";
     try {
       const saved = localStorage.getItem("kibo_lang");
       if (saved === "en" || saved === "es") initialLang = saved;

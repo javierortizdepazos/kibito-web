@@ -565,7 +565,7 @@ export const I18N: Dict = {
   "login.error": { es: "Contraseña incorrecta.", en: "Wrong password." },
 };
 
-let currentLang: Lang = "es";
+let currentLang: Lang = "en";
 
 export function getLang(): Lang {
   return currentLang;

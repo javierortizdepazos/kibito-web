@@ -12,7 +12,7 @@ export const metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es">
+    <html lang="en">
       <head>
         {/* Aplica el tema guardado antes de pintar, para que no parpadee al cargar. */}
         <script
